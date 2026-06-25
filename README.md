@@ -68,10 +68,6 @@ const samir = {
 
 ---
 
-# 🏆 Competitive Programming
-
----
-
 ## 🏆 Coding Profiles
 
 <div align="center">
