@@ -58,11 +58,11 @@ const samir = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samiralam321&show_icons=true&theme=tokyonight"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samiralam321&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=samiralam321&theme=tokyonight"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=samiralam321&theme=tokyonight&hide_border=true" />
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samiralam321&layout=compact&theme=tokyonight"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samiralam321&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
